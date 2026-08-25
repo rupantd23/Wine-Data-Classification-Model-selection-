@@ -59,7 +59,7 @@ The underlying script structural logic mimics the grading engine:
 
 ```R
 # 1. Load the compressed submission payload
-load('230443.Rdata')
+load('230883.Rdata')
 
 # 2. Extract predictors from a test holdout 
 y_test <- test_data$quality
